@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Azidovex AI logo">
+  <rect width="64" height="64" rx="16" fill="#0b0e14" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#252f42" stroke-width="2" />
+  <path d="M32 14L49 48H41.5L37.8 40H26.2L22.5 48H15L32 14ZM28.8 34H35.2L32 27L28.8 34Z" fill="#4f6ef7" />
+</svg>

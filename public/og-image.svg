@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Azidovex AI — Fast, Free Edge AI Chat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14" />
+      <stop offset="100%" stop-color="#131a2b" />
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#3b5bdb" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="none" stroke="#252f42" stroke-width="2" />
+  <rect x="96" y="104" width="68" height="68" rx="16" fill="#131822" stroke="#384e99" stroke-width="2" />
+  <path d="M130 119L147 153H139.5L135.8 145H124.2L120.5 153H113L130 119ZM126.8 139H133.2L130 132L126.8 139Z" fill="#6380ff" />
+  <text x="184" y="150" fill="#a6b3ca" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600">ai.azidovex.cyou</text>
+  <text x="96" y="290" fill="#e8edf5" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="700">Azidovex AI</text>
+  <text x="96" y="365" fill="#a6b3ca" font-family="system-ui, -apple-system, sans-serif" font-size="34">Fast, Free Edge AI Chat on Cloudflare Workers AI</text>
+  <rect x="96" y="438" width="210" height="48" rx="24" fill="#233368" stroke="#384e99" stroke-width="1.5" />
+  <text x="201" y="469" text-anchor="middle" fill="#e8edf5" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">No Sign-Up</text>
+  <rect x="326" y="438" width="228" height="48" rx="24" fill="#131822" stroke="#252f42" stroke-width="1.5" />
+  <text x="440" y="469" text-anchor="middle" fill="#e8edf5" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">Streaming SSE</text>
+  <rect x="574" y="438" width="250" height="48" rx="24" fill="#131822" stroke="#252f42" stroke-width="1.5" />
+  <text x="699" y="469" text-anchor="middle" fill="#e8edf5" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">Zero Chat Storage</text>
+</svg>
